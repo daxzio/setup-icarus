@@ -27,7 +27,7 @@ jobs:
         run: |
           iverilog -V
           vvp -V
-          iverilog -V | grep -F "2026.11.04-dirty"
+          iverilog -V | grep -F "2026.12.15-dirty"
 
       - name: Compile and run
         run: |

@@ -16,17 +16,18 @@ jobs:
       - run: iverilog -V
 ```
 
-The default `version` is the latest package release (`2026.11.04` devel snapshot unless you pin `v13_0`).
+The default `version` is the latest package release (`2026.12.15` devel snapshot unless you pin `v13_0`).
 
 ```yaml
 - uses: daxzio/setup-icarus@v1
   with:
-    version: "2026.11.04"
+    version: "2026.12.15"
 ```
 
 ## Tags
 
 | Tag | What it is |
 |---|---|
-| `2026.11.04` | Latest devel snapshot; assets for 24.04 and 26.04 |
+| `2026.12.15` | Latest devel snapshot (`master` @ 2026-12-15); assets for 24.04 and 26.04 |
+| `2026.11.04` | Earlier devel snapshot; assets for 24.04 and 26.04 |
 | `v13_0` | Upstream stable 13.0 |
